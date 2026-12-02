@@ -2,11 +2,11 @@
 
 Name:		perl-%{module}
 Version:	0.7
-Release:	5
+Release:	6
 Summary:	%{module} module for perl
 License:	GPLv2+
 Group:		Development/Perl
-URL:		https://refdb.sourceforge.net
+URL:		https://refdb.sourceforge.net/
 Source:		http://prdownloads.sourceforge.net/refdb/%{module}-%{version}.tar.gz
 
 BuildRequires:	make
